@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 Razorpay GTM Job Change Tracker
+#  Razorpay GTM Job Change Tracker
 
 **Automated LinkedIn job monitoring, delta detection, and cold outreach generation for Go-To-Market professionals targeting Razorpay.**
 
