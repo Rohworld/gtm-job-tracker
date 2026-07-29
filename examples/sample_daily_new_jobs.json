@@ -1,0 +1,20 @@
+{
+  "run_date": "2026-07-14T20:21:55.602024",
+  "new_opportunities": 2,
+  "jobs": [
+    {
+      "job_id": "0000000001",
+      "title": "Example Role - Product Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "posted": "2026-07-14",
+      "url": "https://www.linkedin.com/jobs/view/example-role-0000000001"
+    },
+    {
+      "job_id": "0000000002",
+      "title": "Example Role - Engineering Manager",
+      "location": "Mumbai, Maharashtra, India",
+      "posted": "2026-07-14",
+      "url": "https://www.linkedin.com/jobs/view/example-role-0000000002"
+    }
+  ]
+}

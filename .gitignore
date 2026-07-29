@@ -1,0 +1,48 @@
+# ============================================================
+# Razorpay GTM Job Tracker -- .gitignore
+# ============================================================
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ----- Virtual Environment -----
+venv/
+env/
+.venv/
+
+# ----- IDE / Editor -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ----- Sensitive Data (NEVER commit these) -----
+# Encryption salt -- needed for decryption but should NOT be on GitHub
+gtm_key.salt
+
+# Encrypted files -- contain your actual data
+*.enc
+
+# Backup archives -- encrypted ZIPs of your data
+secure_backups/
+
+# PII scan reports -- may contain sensitive findings
+pii_scan_report.txt
+
+# ----- Output Files (generated on each run) -----
+# These contain job data and contact info -- keep local only
+daily_new_jobs.json
+daily_outreach_list.txt
+razorpay_jobs_history.json
